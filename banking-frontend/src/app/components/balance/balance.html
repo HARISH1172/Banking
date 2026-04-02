@@ -1,0 +1,27 @@
+<h2 class="title">Check Balance</h2>
+
+<div class="form-container">
+
+  <div class="form-group">
+    <label for="accNo">Account Number</label>
+    <input
+      id="accNo"
+      type="number"
+      placeholder="Enter account number"
+      [(ngModel)]="accNo"
+    />
+  </div>
+
+  <button class="submit-btn" (click)="checkBalance()">
+    Check Balance
+  </button>
+
+  <app-backtohome></app-backtohome>
+
+  <!-- Result -->
+  <div class="result-card" *ngIf="balance !== undefined">
+    <p class="result-label">Available Balance</p>
+    <p class="result-amount">₹ {{ balance }}</p>
+  </div>
+
+</div>

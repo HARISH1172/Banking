@@ -1,0 +1,41 @@
+<h2 class="title">Transfer Money</h2>
+
+<div class="form-container">
+
+  <div class="form-group">
+    <label for="fromAcc">From Account</label>
+    <input
+      id="fromAcc"
+      type="number"
+      placeholder="Enter source account number"
+      [(ngModel)]="from"
+    />
+  </div>
+
+  <div class="form-group">
+    <label for="toAcc">To Account</label>
+    <input
+      id="toAcc"
+      type="number"
+      placeholder="Enter destination account number"
+      [(ngModel)]="to"
+    />
+  </div>
+
+  <div class="form-group">
+    <label for="amount">Amount</label>
+    <input
+      id="amount"
+      type="number"
+      placeholder="Enter transfer amount"
+      [(ngModel)]="amount"
+    />
+  </div>
+
+  <button class="submit-btn" (click)="transfer()">
+    Transfer
+  </button>
+
+  <app-backtohome></app-backtohome>
+
+</div>

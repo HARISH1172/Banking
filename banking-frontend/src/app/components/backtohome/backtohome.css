@@ -1,0 +1,25 @@
+.back-btn {
+  width: 100%;
+  margin-top: 15px;
+  padding: 10px;
+  border-radius: 8px;
+  background: transparent;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+
+  /* 🎨 CSS VARIABLES WITH DEFAULTS */
+  border: 1px solid var(--back-btn-color, #1a73e8);
+  color: var(--back-btn-color, #1a73e8);
+}
+
+.back-btn:hover:not(:disabled) {
+  background: var(--back-btn-color, #1a73e8);
+  color: #fff;
+}
+
+.back-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

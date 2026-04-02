@@ -1,0 +1,66 @@
+/* Page title */
+.title {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 32px;
+  color: #2c3e50;
+}
+
+/* Grid container */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Card base */
+.card {
+  display: block;
+  padding: 25px;
+  border-radius: 12px;
+  background: #ffffff;
+  text-decoration: none;
+  color: #2c3e50;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Hover */
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.18);
+}
+
+/* Heading */
+.card h3 {
+  margin: 0 0 10px;
+  font-size: 20px;
+  color: #1a73e8;
+}
+
+/* Description */
+.card p {
+  margin: 0;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Last card spans full width */
+.full-width {
+  grid-column: 1 / -1;
+  text-align: center;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+  .card-container {
+    grid-template-columns: 1fr;
+  }
+
+  .full-width {
+    grid-column: auto;
+  }
+}

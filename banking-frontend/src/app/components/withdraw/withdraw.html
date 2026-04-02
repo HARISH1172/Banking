@@ -1,0 +1,31 @@
+<h2 class="title">Withdraw Money</h2>
+
+<div class="form-container">
+
+  <div class="form-group">
+    <label for="accNo">Account Number</label>
+    <input
+      id="accNo"
+      type="number"
+      placeholder="Enter account number"
+      [(ngModel)]="accNo"
+    />
+  </div>
+
+  <div class="form-group">
+    <label for="amount">Amount</label>
+    <input
+      id="amount"
+      type="number"
+      placeholder="Enter withdrawal amount"
+      [(ngModel)]="amount"
+    />
+  </div>
+
+  <button class="submit-btn" (click)="withdraw()">
+    Withdraw
+  </button>
+
+  <app-backtohome></app-backtohome>
+
+</div>
